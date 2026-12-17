@@ -1,10 +1,10 @@
 {
   "android": {
-    "version_code": 3,
-    "version_name": "0.2.1",
+    "version_code": 4,
+    "version_name": "0.2.2",
     "min_version_code": 0,
-    "url": "https://github.com/nooralhakami/laqta-updates/releases/download/v0.2.1/Laqta-0.2.1.apk",
-    "sha256": "5e57440b12fd2207e928b3db0f17561d8960a260ead4050babb2e2b3bf29ee7e",
-    "notes": "تحديث تجريبي 0.2.1: زر فحص التحديثات في قائمة الكاميرا، وقناة التحديث التجريبية."
+    "url": "https://github.com/nooralhakami/laqta-updates/releases/download/v0.2.2/Laqta-0.2.2.apk",
+    "sha256": "85c6772622a2cf93aa27722a09055376f24971a1a7a7b64f185438b7ac28ce72",
+    "notes": "جديد في 0.2.2: الرسم على الصورة في المحرر (أسهم وخطوط وأشكال وقلم وتمييز)، و«الرسام» لشرح فكرتك بالرسم ومشاركتها، وإصلاح ظهور دائرة التركيز خارج المعاينة."
   }
 }
