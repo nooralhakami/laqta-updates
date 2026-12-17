@@ -1,10 +1,10 @@
 {
   "android": {
-    "version_code": 2,
-    "version_name": "0.2.0",
+    "version_code": 3,
+    "version_name": "0.2.1",
     "min_version_code": 0,
-    "url": "https://github.com/nooralhakami/laqta-updates/releases/download/v0.2.0/Laqta-0.2.0.apk",
-    "sha256": "d48e841e6c5842ba224aa2e108ce45e151990ab2d0920a95e0997e8e13ebefce",
-    "notes": "تحديث تجريبي لتطبيق لقطة: قناة التحديث داخل التطبيق، وسلة المهملات، والتصنيفات، والإخفاء الذكي."
+    "url": "https://github.com/nooralhakami/laqta-updates/releases/download/v0.2.1/Laqta-0.2.1.apk",
+    "sha256": "5e57440b12fd2207e928b3db0f17561d8960a260ead4050babb2e2b3bf29ee7e",
+    "notes": "تحديث تجريبي 0.2.1: زر فحص التحديثات في قائمة الكاميرا، وقناة التحديث التجريبية."
   }
 }
