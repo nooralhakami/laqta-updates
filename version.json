@@ -1,10 +1,10 @@
 {
   "android": {
-    "version_code": 4,
-    "version_name": "0.2.2",
+    "version_code": 5,
+    "version_name": "0.2.3",
     "min_version_code": 0,
-    "url": "https://github.com/nooralhakami/laqta-updates/releases/download/v0.2.2/Laqta-0.2.2.apk",
-    "sha256": "85c6772622a2cf93aa27722a09055376f24971a1a7a7b64f185438b7ac28ce72",
-    "notes": "جديد في 0.2.2: الرسم على الصورة في المحرر (أسهم وخطوط وأشكال وقلم وتمييز)، و«الرسام» لشرح فكرتك بالرسم ومشاركتها، وإصلاح ظهور دائرة التركيز خارج المعاينة."
+    "url": "https://github.com/nooralhakami/laqta-updates/releases/download/v0.2.3/Laqta-0.2.3.apk",
+    "sha256": "134bc89320f0175f15f9e3e640d4bf38871b4e66e8f9e6cdaf9bd8164bbe3d1c",
+    "notes": "جديد في 0.2.3: الشعارات المكبَّرة داخل شريط الشعارات لا تظهر خارج حدوده؛ يُقص الزائد من أطرافها، ويُختار الجزء الظاهر بمنزلق أعلى/أسفل."
   }
 }
